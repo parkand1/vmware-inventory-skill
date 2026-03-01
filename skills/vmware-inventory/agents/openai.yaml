@@ -1,0 +1,4 @@
+interface:
+  display_name: "VMware Inventory"
+  short_description: "Assess and inventory VMware VMs for migration readiness"
+  default_prompt: "Use $vmware-inventory to collect VM inventory and assess migration readiness."
